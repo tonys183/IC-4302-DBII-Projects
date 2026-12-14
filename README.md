@@ -1,32 +1,32 @@
-# IC-4302 — Bases de Datos II
+# IC-4302 — Databases II
 
 <p align="center">
   <img alt="Java" src="https://img.shields.io/badge/Java-ED8B00?style=plastic&logo=openjdk&logoColor=white">
   <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=plastic&logo=postgresql&logoColor=white">
   <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=plastic&logo=python&logoColor=white">
-  <a href="LICENSE"><img alt="Licencia GPL-3.0" src="https://img.shields.io/github/license/tonys183/IC-4302-BDII-Proyectos?style=plastic&label=Licencia&logo=opensourceinitiative&logoColor=white"></a>
+  <a href="LICENSE"><img alt="License GPL-3.0" src="https://img.shields.io/github/license/tonys183/IC-4302-BDII-Proyectos?style=plastic&label=License&logo=opensourceinitiative&logoColor=white"></a>
 </p>
 
 <p align="center">
-  <a href="#proyecto-i-aplicación-web-de-apoyo-para-pymes">Proyecto I</a> · <a href="#proyecto-ii-replicación-y-análisis-de-datos-de-alquiler-de-películas">Proyecto II</a> · <a href="#proyecto-iii-integración-y-análisis-de-datos-con-sparksql">Proyecto III</a>
+  <a href="#project-i-web-application-to-support-smes">Project I</a> · <a href="#project-ii-movie-rental-data-replication-and-analysis">Project II</a> · <a href="#project-iii-data-integration-and-analysis-with-sparksql">Project III</a>
 </p>
 
-Proyectos del curso Bases de Datos II (IC-4302), enfocados en el desarrollo de aplicaciones con bases de datos, la replicación e inteligencia de negocios y el procesamiento de datos para análisis.
+Projects from the Databases II course (IC-4302), focused on developing database applications, replication and business intelligence, and processing data for analysis.
 
-## Proyecto I (Aplicación web de apoyo para PYMES)
+## Project I (Web application to support SMEs)
 
-El proyecto consistía en desarrollar una aplicación web que apoyara la actividad comercial de un emprendimiento o pequeña y mediana empresa, en el contexto de las dificultades provocadas por la pandemia de COVID-19. La propuesta debía permitir el acceso mediante autenticación, administrar información de catálogos y transacciones, y generar reportes parametrizados para consultar datos relevantes de la operación del negocio.
+The project was to develop a web application to support the commercial activity of a venture or a small or medium-sized enterprise in the context of the difficulties caused by the COVID-19 pandemic. The proposal had to provide authenticated access, manage catalog and transaction information, and generate parameterized reports to look up data relevant to business operations.
 
-El trabajo incluía el diseño de una base de datos relacional normalizada y su conexión con una aplicación en Java utilizando Oracle en la nube. La solución debía organizarse en capas y utilizar paquetes, procedimientos y funciones PL/SQL para realizar modificaciones y consultas. También se contemplaba una bitácora de auditoría mediante triggers para conservar el registro de determinados cambios y facilitar el seguimiento de la información.
+The work included designing a normalized relational database and connecting it to a Java application using Oracle in the cloud. The solution had to be organized in layers and use PL/SQL packages, procedures, and functions to make changes and run queries. It also included an audit log implemented with triggers to keep a record of certain changes and make the information easier to track.
 
-## Proyecto II (Replicación y análisis de datos de alquiler de películas)
+## Project II (Movie rental data replication and analysis)
 
-El proyecto consistía en construir un entorno de inteligencia de negocios a partir de una base de datos de alquiler de películas. Además de gestionar operaciones como el registro de clientes, alquileres y devoluciones, se debía configurar la replicación lógica en PostgreSQL para mantener una instancia secundaria actualizada y separar el trabajo transaccional del análisis de datos.
+The project was to build a business intelligence environment from a movie rental database. Alongside managing operations such as registering customers, rentals, and returns, it was necessary to configure logical replication in PostgreSQL to keep a secondary instance up to date and separate transactional work from data analysis.
 
-La propuesta incorporaba un datamart con un modelo estrella para estudiar la cantidad de alquileres y los ingresos desde distintas perspectivas, como películas, categorías, actores, fechas, ubicaciones y sucursales. A partir de ese modelo se debían construir dashboards en Tableau que permitieran explorar tendencias y comparar resultados para apoyar la toma de decisiones. El trabajo también contemplaba controlar el acceso mediante roles y documentar la alimentación del modelo analítico y la configuración de la réplica.
+The proposal included a data mart with a star schema to study rental counts and revenue from different perspectives, such as movies, categories, actors, dates, locations, and branches. Tableau dashboards had to be built from this model to explore trends and compare results in support of decision-making. The work also included controlling access through roles and documenting how the analytical model was populated and how the replica was configured.
 
-## Proyecto III (Integración y análisis de datos con SparkSQL)
+## Project III (Data integration and analysis with SparkSQL)
 
-El proyecto consistía en extraer, transformar e integrar datos de criminalidad del Organismo de Investigación Judicial (OIJ) con indicadores socioeconómicos del Instituto Nacional de Estadística y Censos (INEC). El objetivo era preparar información de distintas fuentes para analizar la distribución de los delitos en Costa Rica y explorar su relación con indicadores como la tasa de ocupación.
+The project was to extract, transform, and integrate crime data from the Judicial Investigation Agency (OIJ) with socioeconomic indicators from the National Institute of Statistics and Censuses (INEC). The objective was to prepare information from different sources to analyze the distribution of crime in Costa Rica and explore its relationship with indicators such as the employment rate.
 
-El procesamiento debía realizarse con SparkSQL en Python e incluir la limpieza y normalización de los nombres de los distritos, la identificación de registros sin coincidencia y la integración de ambos conjuntos de datos. Los datos limpios se guardarían en PostgreSQL y el análisis se presentaría en un notebook de Jupyter con estadísticas y visualizaciones por distrito, tipo de delito, día de la semana y sexo de las víctimas, junto con interpretaciones y conclusiones sobre los resultados.
+Processing had to be done with SparkSQL in Python and include cleaning and standardizing district names, identifying unmatched records, and integrating both datasets. The cleaned data would be stored in PostgreSQL, and the analysis would be presented in a Jupyter notebook with statistics and visualizations by district, crime type, day of the week, and victims' sex, along with interpretations and conclusions about the results.
